@@ -352,16 +352,17 @@ with tab4:
     st.subheader("2. Que encontre?")
 
     st.markdown(
-        "- **Mayor concentracion en estaciones permanentes:** Las estaciones fijas representan casi "
-        "el 90% de los reportes y promedian 32.3 alertas por encima de la norma frente a 4.5 "
-        "en las estaciones indicativas temporales.\n"
-
-        "- **Aumento sostenido desde 2018:** Entre 2011 y 2017 los niveles se mantuvieron bajos pero "
-        "a partir de 2018 se observa un crecimiento marcado en los episodios de contaminacion "
-        "alcanzando su punto mas alto en 2024.\n"
-
-        "- **Alertas prolongadas en el tiempo:** Cuando una estacion registra multiples excedencias "
-        "estas suelen extenderse durante varios dias seguidos y no como eventos aislados."
+       st.markdown(
+    "**Relación entre las excedencias y los días afectados:** "
+    "El análisis muestra una relación positiva fuerte (0.85) entre "
+    "el número de veces que se supera el límite permitido y los días "
+    "en que se presentan estas excedencias. Esto indica que ambas "
+    "variables tienden a aumentar conjuntamente.\n\n"
+    "Este resultado permite identificar estaciones con mayores "
+    "registros de contaminación y orientar el seguimiento de los "
+    "casos más frecuentes. Sin embargo, esta relación no demuestra "
+    "que una variable sea la causa de la otra."
+)
     )
 
     st.subheader("3. Que significa?")
