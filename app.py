@@ -352,7 +352,7 @@ with tab4:
     st.subheader("2. Que encontre?")
 
     st.markdown(
-       st.markdown(
+    
     "**Relación entre las excedencias y los días afectados:** "
     "El análisis muestra una relación positiva fuerte (0.85) entre "
     "el número de veces que se supera el límite permitido y los días "
@@ -362,7 +362,7 @@ with tab4:
     "registros de contaminación y orientar el seguimiento de los "
     "casos más frecuentes. Sin embargo, esta relación no demuestra "
     "que una variable sea la causa de la otra."
-    )
+    
     )
 
     st.subheader("3. Que significa?")
