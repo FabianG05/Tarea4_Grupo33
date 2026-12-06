@@ -362,7 +362,7 @@ with tab4:
     "registros de contaminación y orientar el seguimiento de los "
     "casos más frecuentes. Sin embargo, esta relación no demuestra "
     "que una variable sea la causa de la otra."
-)
+
     )
 
     st.subheader("3. Que significa?")
